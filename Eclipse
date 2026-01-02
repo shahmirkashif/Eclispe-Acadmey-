@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Eclipse Academy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Eclipse Academy</h1>
+    <p>Empowering Minds. Shaping Futures.</p>
+    <hr>
+  </header>
+
+  <!-- About Section -->
+  <section>
+    <h2>About Us</h2>
+    <p>
+      Eclipse Academy is a leading educational institute dedicated to academic excellence.
+      With over <strong>500+ successful students</strong>, we focus on quality education,
+      discipline, and personal growth.
+    </p>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section>
+    <h2>Why Choose Eclipse Academy?</h2>
+    <ul>
+      <li>Experienced and qualified teachers</li>
+      <li>Over 500 enrolled and graduated students</li>
+      <li>Modern teaching methods</li>
+      <li>Regular tests and progress reports</li>
+      <li>Student-focused learning environment</li>
+    </ul>
+  </section>
+
+  <!-- Courses -->
+  <section>
+    <h2>Our Programs</h2>
+    <p>We offer coaching in:</p>
+    <ul>
+      <li>School & College Subjects</li>
+      <li>Exam Preparation</li>
+      <li>Concept-Based Learning</li>
+      <li>Career Guidance</li>
+    </ul>
+  </section>
+
+  <!-- Admissions -->
+  <section>
+    <h2>Admissions Open</h2>
+    <p>
+      Admissions are now open for new students. Join Eclipse Academy and
+      take the first step towards a brighter future.
+    </p>
+    <p><strong>Limited seats available!</strong></p>
+  </section>
+
+  <!-- Contact -->
+  <section>
+    <h2>Contact Us</h2>
+    <p>Email: info@eclipseacademy.com</p>
+    <p>Phone: +92 300 0000000</p>
+    <p>Location: Your City, Pakistan</p>
+  </section>
+
+  <hr>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Eclipse Academy. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
